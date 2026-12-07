@@ -1,0 +1,3 @@
+[submodule "UpDesk-Data-Base"]
+	path = UpDesk-Data-Base
+	url = https://github.com/mancijo/UpDesk-Data-Base
